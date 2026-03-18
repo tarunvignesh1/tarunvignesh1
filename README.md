@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tarun Vignesh</h1>
-<h3 align="center">AWS Cloud Architect</h3>
+<h3 align="center">Software Test Engineer</h3>
 
 
 - 🌱 I’m a self learning enthusiastic Cloud Networking Engineer from Canada. 

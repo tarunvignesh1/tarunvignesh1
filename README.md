@@ -5,7 +5,7 @@
 - 🌱 I’m a self learning enthusiastic Cloud Networking Engineer from Canada. 
 
 
-- 📫 How to reach me **tarunvignesh1@gmail.com**  Or Connect in <a href = "https://linkedin.com/in/tarunvignesh">LinkedIn</a>
+- 📫 How to reach me **contact@tarunx.fyi**  Or Connect in <a href = "https://linkedin.com/in/tarunvignesh">LinkedIn</a>
 
 
 
